@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Privacy Policy — GigTaxAlert</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap');
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #0f1117;
+    --surface: #181c27;
+    --border: #252a38;
+    --accent: #4f8ef7;
+    --accent-dim: rgba(79,142,247,0.12);
+    --text: #e4e8f0;
+    --muted: #8b93a8;
+    --display: 'Sora', sans-serif;
+    --body: 'Inter', sans-serif;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--body);
+    font-size: 15px;
+    line-height: 1.75;
+    min-height: 100vh;
+  }
+
+  header {
+    border-bottom: 1px solid var(--border);
+    padding: 28px 0;
+    background: var(--bg);
+  }
+
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .brand-icon {
+    width: 36px;
+    height: 36px;
+    background: var(--accent);
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+  }
+
+  .brand-name {
+    font-family: var(--display);
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: -0.3px;
+  }
+
+  .hero {
+    padding: 56px 0 40px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .hero h1 {
+    font-family: var(--display);
+    font-size: clamp(28px, 5vw, 40px);
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: -0.8px;
+    line-height: 1.15;
+    margin-bottom: 14px;
+  }
+
+  .hero h1 span {
+    color: var(--accent);
+  }
+
+  .meta {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 18px;
+  }
+
+  .meta-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .meta-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--accent);
+    flex-shrink: 0;
+  }
+
+  main {
+    padding: 48px 0 80px;
+  }
+
+  section {
+    margin-bottom: 44px;
+  }
+
+  .section-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 10px;
+  }
+
+  h2 {
+    font-family: var(--display);
+    font-size: 20px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 14px;
+    letter-spacing: -0.3px;
+  }
+
+  p {
+    color: #c4c9d8;
+    margin-bottom: 12px;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 14px 0;
+  }
+
+  ul li {
+    display: flex;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    color: #c4c9d8;
+    align-items: flex-start;
+  }
+
+  ul li:last-child { border-bottom: none; }
+
+  .li-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+    margin-top: 9px;
+    flex-shrink: 0;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px 24px;
+    margin-top: 14px;
+  }
+
+  .card-title {
+    font-weight: 600;
+    font-size: 14px;
+    color: #fff;
+    margin-bottom: 4px;
+  }
+
+  .card-sub {
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .highlight-box {
+    background: var(--accent-dim);
+    border: 1px solid rgba(79,142,247,0.25);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin: 16px 0;
+    color: #b8ccf7;
+    font-size: 14px;
+  }
+
+  .divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 40px 0;
+  }
+
+  .contact-block {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .contact-icon {
+    width: 40px;
+    height: 40px;
+    background: var(--accent-dim);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+
+  .contact-block a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  .contact-block a:hover { text-decoration: underline; }
+
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 24px 0;
+    text-align: center;
+    font-size: 13px;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="brand">
+      <div class="brand-icon">💸</div>
+      <span class="brand-name">GigTaxAlert</span>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="hero">
+    <h1>Privacy <span>Policy</span></h1>
+    <p style="color: var(--muted); max-width: 560px;">
+      This policy explains what information GigTaxAlert collects, how it is used, and the choices you have.
+    </p>
+    <div class="meta">
+      <div class="meta-item"><span class="meta-dot"></span> Effective Date: June 14, 2025</div>
+      <div class="meta-item"><span class="meta-dot"></span> Last Updated: June 14, 2025</div>
+      <div class="meta-item"><span class="meta-dot"></span> App: GigTaxAlert</div>
+    </div>
+  </div>
+
+  <main>
+
+    <section>
+      <div class="section-label">Overview</div>
+      <h2>Who We Are</h2>
+      <p>
+        GigTaxAlert ("we," "our," or "us") is a mobile application designed to help freelancers in the US and EU track tax deadlines, estimate quarterly income, and receive timely push notification reminders.
+      </p>
+      <p>
+        We are committed to protecting your privacy. This Privacy Policy applies to the GigTaxAlert mobile application available on Google Play and the Apple App Store.
+      </p>
+    </section>
+
+    <hr class="divider" />
+
+    <section>
+      <div class="section-label">Data Collection</div>
+      <h2>What We Collect</h2>
+      <p>We collect only the minimum data necessary to provide our service:</p>
+      <ul>
+        <li><span class="li-dot"></span><div><strong>Email address</strong> — collected when you create an account or sign up for notifications. Used to identify your account and communicate important updates.</div></li>
+        <li><span class="li-dot"></span><div><strong>Income / earnings data</strong> — figures you manually enter within the app to estimate your tax obligations. This data is stored to power your personalized tax calculations and reminders.</div></li>
+      </ul>
+
+      <div class="highlight-box">
+        We do <strong>not</strong> collect your location, payment card details, contacts, or any data from your device beyond what you voluntarily enter.
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <section>
+      <div class="section-label">Usage</div>
+      <h2>How We Use Your Data</h2>
+      <p>Your data is used solely for the following purposes:</p>
+      <ul>
+        <li><span class="li-dot"></span><div>To create and maintain your account</div></li>
+        <li><span class="li-dot"></span><div>To calculate estimated quarterly tax amounts based on your entered income</div></li>
+        <li><span class="li-dot"></span><div>To send you tax deadline reminders via push notifications or email</div></li>
+        <li><span class="li-dot"></span><div>To improve the reliability and performance of the app</div></li>
+      </ul>
+      <p>We do <strong>not</strong> sell, rent, or share your personal data with third parties for marketing purposes.</p>
+    </section>
+
+    <hr class="divider" />
+
+    <section>
+      <div class="section-label">Third Parties</div>
+      <h2>Third-Party Services</h2>
+      <p>GigTaxAlert uses the following third-party service to operate:</p>
+
+      <div class="card">
+        <div class="card-title">🔥 Firebase (Google LLC)</div>
+        <div class="card-sub" style="margin-top: 6px; color: #c4c9d8; line-height: 1.6;">
+          We use Firebase for user authentication, cloud data storage (Firestore), and app analytics. Firebase may collect device identifiers and usage data in accordance with Google's Privacy Policy.
+          <br/><br/>
+          <a href="https://policies.google.com/privacy" style="color: #4f8ef7; font-size: 13px;">View Google / Firebase Privacy Policy →</a>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <section>
+      <div class="section-label">Data Retention</div>
+      <h2>How Long We Keep Your Data</h2>
+      <p>
+        Your account data (email and income entries) is retained for as long as your account remains active. If you delete your account, all associated personal data is permanently removed from our systems within 30 days.
+      </p>
+    </section>
+
+    <hr class="divider" />
+
+    <section>
+      <div class="section-label">Your Rights</div>
+      <h2>Your Privacy Rights</h2>
+      <p>Depending on your location, you may have the following rights:</p>
+      <ul>
+        <li><span class="li-dot"></span><div><strong>Access</strong> — request a copy of the data we hold about you</div></li>
+        <li><span class="li-dot"></span><div><strong>Correction</strong> — request that inaccurate data be corrected</div></li>
+        <li><span class="li-dot"></span><div><strong>Deletion</strong> — request that your account and data be deleted</div></li>
+        <li><span class="li-dot"></span><div><strong>Portability</strong> — request your data in a machine-readable format (EU users under GDPR)</div></li>
+        <li><span class="li-dot"></span><div><strong>Opt-out</strong> — unsubscribe from email communications at any time via the unsubscribe link in any email</div></li>
+      </ul>
+      <p>To exercise any of these rights, contact us at the email below.</p>
+    </section>
+
+    <hr class="divider" />
+
+    <section>
+      <div class="section-label">Children</div>
+      <h2>Children's Privacy</h2>
+      <p>
+        GigTaxAlert is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us and we will delete it promptly.
+      </p>
+    </section>
+
+    <hr class="divider" />
+
+    <section>
+      <div class="section-label">Updates</div>
+      <h2>Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. When we do, the "Last Updated" date at the top of this page will be revised. Continued use of the app after changes constitutes your acceptance of the updated policy.
+      </p>
+    </section>
+
+    <hr class="divider" />
+
+    <section>
+      <div class="section-label">Contact</div>
+      <h2>Get in Touch</h2>
+      <p>If you have any questions or requests regarding your privacy, reach out to us:</p>
+      <div class="contact-block">
+        <div class="contact-icon">✉️</div>
+        <div>
+          <div style="font-weight: 600; color: #fff; margin-bottom: 4px;">GigTaxAlert Support</div>
+          <div style="color: var(--muted); font-size: 14px;">Email: <a href="mailto:support@gigtaxalert.com">support@gigtaxalert.com</a></div>
+          <div style="color: var(--muted); font-size: 13px; margin-top: 4px;">We aim to respond within 48 hours.</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  <div class="container">
+    © 2025 GigTaxAlert. All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>
